@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="oneblock"
+version="1.0.0"
+displayName="One Block Random"
+description="One Block: 10 khối đất, rương khởi đầu, sau đó random mọi khối và đồ (kể cả từ mod khác)."
+
+[[dependencies.oneblock]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.oneblock]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"
